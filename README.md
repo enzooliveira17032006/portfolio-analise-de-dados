@@ -1,10 +1,16 @@
 # Portfólio de Análise de Dados
 
-**Enzo Santos · Power BI · Power Query · DAX**
+**Enzo Santos**
+
+![Power BI](https://img.shields.io/badge/Power_BI-A2E88D?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-315A49?style=flat-square)
+![DAX](https://img.shields.io/badge/DAX-172126?style=flat-square)
 
 Três estudos de negócio com dados sintéticos, modelagem em Power BI e prévias interativas no navegador.
 
-**[Abrir o portfólio](https://enzooliveira17032006.github.io/portfolio-analise-de-dados/)** · [Guia de downloads](downloads/README.md) · [LinkedIn](https://www.linkedin.com/in/enzo-santos-8b0a37449/)
+[![Abrir o portfólio interativo](https://img.shields.io/badge/Abrir_portf%C3%B3lio_interativo-23624A?style=for-the-badge)](https://enzooliveira17032006.github.io/portfolio-analise-de-dados/)
+
+[Guia de downloads](downloads/README.md) · [LinkedIn](https://www.linkedin.com/in/enzo-santos-8b0a37449/)
 
 ---
 
