@@ -1,9 +1,30 @@
 # Portfólio de Análise de Dados
 
-Site estático com prévias interativas de Vendas, Clientes e Entregas. Para visualizar a versão local, abra [index.html](index.html) no navegador.
+**Enzo Santos · Power BI · Power Query · DAX**
 
-Os [downloads](downloads/README.md) reúnem os projetos do Power BI Desktop com os dados sintéticos e as instruções de abertura.
+Três estudos de negócio com dados sintéticos, modelagem em Power BI e prévias interativas no navegador.
 
-## Publicação
+**[Abrir o portfólio](https://enzooliveira17032006.github.io/portfolio-analise-de-dados/)** · [Guia de downloads](downloads/README.md) · [LinkedIn](https://www.linkedin.com/in/enzo-santos-8b0a37449/)
 
-O site usa HTML, CSS e JavaScript e está na raiz da branch `main`. Depois de enviar o repositório ao GitHub, abra **Settings → Pages** e selecione **Deploy from a branch**, **main** e **/(root)**.
+---
+
+## Projetos
+
+| Projeto | Pergunta de negócio | Indicadores em destaque | Power BI Desktop |
+|---|---|---|---|
+| **Vendas** | O que explica a variação do faturamento? | Faturamento líquido, pedidos e ticket médio | [Baixar ZIP](downloads/vendas-power-bi.zip) |
+| **Clientes** | Quem compra mais e quem parou de comprar? | Compradores, frequência e retenção | [Baixar ZIP](downloads/clientes-power-bi.zip) |
+| **Entregas** | Onde estão os atrasos nas entregas? | Pontualidade (OTD), volume e custo médio | [Baixar ZIP](downloads/entregas-power-bi.zip) |
+
+Cada pacote inclui o projeto Power BI em formato PBIP, os CSVs sintéticos e um guia de abertura.
+
+## Estrutura
+
+| Arquivo ou pasta | Função |
+|---|---|
+| [index.html](index.html) | Página principal do portfólio |
+| [styles.css](styles.css) | Estilos e layout responsivo |
+| [demonstracoes.js](demonstracoes.js) e [dados-demonstracoes.js](dados-demonstracoes.js) | Interações e dados agregados das prévias |
+| [downloads/](downloads/README.md) | Pacotes para explorar os relatórios no Power BI Desktop |
+
+O site é publicado pelo GitHub Pages a partir da raiz da branch `main`. Para abrir a versão local, abra o arquivo `index.html` no navegador.
